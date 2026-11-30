@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Alumni Fakultas Ilmu Komputer</title>
+
+    <!-- CSS INTERNAL -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: navy;
+            border-bottom: 2px solid navy;
+            padding-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: navy;
+            color: white;
+        }
+
+        .search-box {
+            width: 90%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .alumni-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .alumni-card {
+            background-color: #eaf0f8;
+            padding: 15px;
+            width: 200px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        /* EFEK HOVER */
+        .alumni-card:hover {
+            transform: translateY(-8px);
+            background-color: lightblue;
+            box-shadow: 0 5px 10px gray;
+        }
+
+        input,
+        textarea,
+        select {
+            padding: 8px;
+            margin: 5px 0;
+            max-width: 100%;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>FAKULTAS ILMU KOMPUTER</h1>
+        <h3>Universitas Kuningan</h3>
+        <p>Jl. Pramuka No.67, Kuningan, Jawa Barat 45512</p>
+    </header>
+
+    <!-- VISI MISI -->
+    <section>
+        <h2>Visi - Misi Fakultas</h2>
+
+        <h3>Visi</h3>
+        <p>
+            Terwujudnya Fakultas Ilmu Komputer Universitas Kuningan
+            sebagai fakultas andal yang unggul dalam penyelenggaraan
+            Tri Darma Perguruan Tinggi di Wilayah Jawa Barat pada tahun 2032.
+        </p>
+
+        <h3>Misi</h3>
+        <ol>
+            <li>Menyelenggarakan pendidikan, penelitian, dan pengabdian kepada masyarakat.</li>
+            <li>Mengembangkan kehidupan akademik yang sehat.</li>
+            <li>Menyelenggarakan riset ilmiah di bidang ilmu dan teknologi.</li>
+            <li>Menyelenggarakan pertemuan ilmiah tingkat lokal maupun nasional.</li>
+            <li>Melayani dan menyatu dengan masyarakat.</li>
+            <li>Mengembangkan generasi muda yang mandiri dan profesional.</li>
+            <li>Meningkatkan budaya membaca dan wawasan IPTEK.</li>
+        </ol>
+    </section>
+
+    <!-- PROFIL SISTEM INFORMASI -->
+    <section>
+        <h2>Profil Program Studi Sistem Informasi</h2>
+
+        <h3>Visi</h3>
+        <p>
+            Terwujudnya program studi Sistem Informasi sebagai program studi
+            yang handal dan unggul dalam penyelenggaraan Tri Darma Perguruan
+            Tinggi, unggul di bidang rekayasa sistem informasi di Wilayah
+            Jawa Barat pada tahun 2032.
+        </p>
+
+        <h3>Profil Lulusan dan Pilihan Karir</h3>
+        <p>
+            System Analyst, Data Analyst, Chief Information Officer (CIO),
+            Software Quality Assurance.
+        </p>
+
+        <h3>Kegiatan MBKM</h3>
+        <ul>
+            <li>Magang</li>
+            <li>Studi Independen</li>
+            <li>Bangkit Academy</li>
+            <li>Pertukaran Mahasiswa Merdeka (PMM) Nusantara</li>
+            <li>International Credit Transfer (ICT)</li>
+        </ul>
+
+        <h3>Program Unggulan</h3>
+        <ul>
+            <li>Pertukaran Mahasiswa ke University Utara Malaysia (UUM)</li>
+            <li>Praktisi/Dosen Kompetensi dari Universitas lain</li>
+        </ul>
+
+        <h3>Prestasi Mahasiswa</h3>
+        <ul>
+            <li>Juara 1 lomba Desain Cindramata 2018</li>
+            <li>Juara Favorit lomba poster STIKKU 2017</li>
+            <li>Mahasiswa Berprestasi UNIKU 2022</li>
+            <li>Duta Putra Sosial Kuningan 2022</li>
+            <li>Juara LIDKTI Konsep Garapan Terbaik 2022</li>
+            <li>PPK Ormawa</li>
+        </ul>
+    </section>
+
+    <!-- DAFTAR DOSEN -->
+    <section>
+        <h2>Daftar Dosen</h2>
+
+        <table>
+            <tr>
+                <th>No.</th>
+                <th>Nama</th>
+                <th>Homebase</th>
+                <th>Rumpun Keilmuan</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Tito Sugiharto, M.Eng.</td>
+                <td>Teknik Informatika</td>
+                <td>Computer Engineering</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Erik Kurniadi, M.Kom.</td>
+                <td>Sistem Informasi</td>
+                <td>Information System</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Jerry D. Rahajaan, M.Sn.</td>
+                <td>Desain Komunikasi Visual</td>
+                <td>Seni, Desain, dan Media</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Panji Novantara, M.T.</td>
+                <td>Teknik Informatika</td>
+                <td>Teknologi Informasi</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- DATA ALUMNI -->
+    <section>
+        <h2>Profil Alumni</h2>
+
+        <p>Cari alumni berdasarkan nama atau jurusan:</p>
+
+        <input type="text" id="searchAlumni" class="search-box" placeholder="Masukkan nama atau jurusan..."
+            onkeyup="cariAlumni()">
+
+        <div class="alumni-container" id="daftarAlumni">
+
+            <div class="alumni-card">
+                <h3>usep santoso</h3>
+                <p>Jurusan: Sistem Informasi</p>
+                <p>Angkatan: 2020</p>
+            </div>
+
+            <div class="alumni-card">
+                <h3>iin imanudin</h3>
+                <p>Jurusan: sistem informasi</p>
+                <p>Angkatan: 2021</p>
+            </div>
+
+            <div class="alumni-card">
+                <h3>Siti Aminah</h3>
+                <p>Jurusan: Sistem Informasi</p>
+                <p>Angkatan: 2022</p>
+            </div>
+
+            <div class="alumni-card">
+                <h3>mulyono</h3>
+                <p>Jurusan: Sistem Informasi</p>
+                <p>Angkatan: 2020</p>
+            </div>
+
+        </div>
+
+        <p id="hasilPencarian"></p>
+    </section>
+
+    <!-- FORMULIR ALUMNI -->
+    <section>
+        <h2>Formulir Data Alumni</h2>
+
+        <form onsubmit="simpanData(event)">
+
+            <p>Nama Lengkap</p>
+            <input type="text" required>
+
+            <p>Tempat Lahir</p>
+            <input type="text" required>
+
+            <p>Tanggal Lahir</p>
+            <input type="date" required>
+
+            <p>Jenis Kelamin</p>
+            <input type="radio" name="jk" value="Laki-laki" required>
+            Laki-laki
+
+            <input type="radio" name="jk" value="Perempuan">
+            Perempuan
+
+            <p>E-mail</p>
+            <input type="email" required>
+
+            <p>No HP</p>
+            <input type="number" required>
+
+            <p>Kota</p>
+            <select required>
+                <option value="">Pilih Kota</option>
+                <option>Bogor</option>
+                <option>Jakarta</option>
+                <option>Bekasi</option>
+                <option>Tangerang</option>
+                <option>Depok</option>
+                <option>Cikarang</option>
+                <option>Banten</option>
+                <option>Kuningan</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Simpan</button>
+            <button type="reset">Batal</button>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Copyright &copy; 2026 Fakultas Ilmu Komputer Universitas Kuningan</p>
+    </footer>
+
+    <!-- JAVASCRIPT INTERNAL -->
+    <script>
+
+        // FUNGSI PENCARIAN ALUMNI
+        function cariAlumni() {
+
+            let input = document.getElementById("searchAlumni")
+                .value.toLowerCase();
+
+            let alumni = document.getElementsByClassName("alumni-card");
+
+            let jumlah = 0;
+
+            for (let i = 0; i < alumni.length; i++) {
+
+                let data = alumni[i].innerText.toLowerCase();
+
+                if (data.includes(input)) {
+                    alumni[i].style.display = "block";
+                    jumlah++;
+                } else {
+                    alumni[i].style.display = "none";
+                }
+
+            }
+
+            document.getElementById("hasilPencarian").innerText =
+                jumlah + " alumni ditemukan.";
+
+        }
+
+        // FUNGSI SIMPAN FORMULIR
+        function simpanData(event) {
+
+            event.preventDefault();
+
+            alert("Data alumni berhasil disimpan!");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
